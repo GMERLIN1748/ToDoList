@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0716;
+  --color-surface: rgba(255, 255, 255, 0.06);
+  --color-ink: #f5f3ff;
+  --color-muted: #a79fdb;
+  --color-accent: #9187ff;
+  --color-divider: rgba(255, 255, 255, 0.14);
+  --color-warning: #ff9d85;
+}
+
+html,
+body {
+  min-height: 100%;
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans), sans-serif;
+  background:
+    radial-gradient(circle at 82% 92%, #f5f2ff 0%, #cec2ff 9%, #8879f5 24%, #4a35d1 42%, #1c1148 62%, #0a0616 80%, #030108 100%);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+@keyframes draw-strike {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes check-pop {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
